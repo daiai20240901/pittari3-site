@@ -1,8 +1,8 @@
 # ぴったり3組 - 数字パズル 公式サイト
 
-開発者：Daiki Kawai  
-iOS / iPhone・iOS 17以降 / バージョン表記：1.0  
-Bundle ID：com.daiki.pittari3  
+開発者：Daiki Kawai
+iOS / iPhone・iOS 17以降 / バージョン表記：1.0
+Bundle ID：com.daiki.pittari3
 お問い合わせ：dai.apps.support+pittari3@gmail.com
 
 アプリ紹介、サポート、プライバシーポリシーの静的サイトです。HTML/CSSのみ。JavaScript、外部フレームワーク、外部フォント、解析、サイト広告、独自Cookie、問い合わせフォームは使用しません。
