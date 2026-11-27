@@ -71,6 +71,7 @@ URLを変更する場合はcanonical/OG URLとApp Store Connectの入力も揃�
 - Google Mobile Ads 13.13.0 / UMP 3.1.0。SDK設定は広告パーソナライズ無効、npa=1、Publisher first-party ID無効、権限由来の自動概略位置収集無効。
 - ATT要求・アプリ自身のIDFA直接取得処理なし。これは他の識別子・情報送信がないという意味ではありません。
 - UMPは毎起動同意情報更新、canRequestAdsを確認、必要なフォーム・ホームのプライバシー設定に対応。
+- Apple StoreKitによる検証済みアプリ配布情報（Bundle ID/配布環境）の参照は広告ID切替用。課金機能はありません。
 - プレイ記録はApplication Support内JSONと旧UserDefaults、設定はUserDefaults。独自サーバー・独自同期・ユーザー登録・Firebase/独立Analytics SDKなし。広告SDK自体の測定・分析は別。
 - GMA Manifestには端末識別子（tracking用途を含む）、概略位置、広告・操作情報、クラッシュ・性能・診断情報の宣言があります。UMPは概略位置・性能・操作情報をアプリ機能目的で宣言。
 - Googleの[データ開示資料](https://developers.google.com/admob/ios/privacy/data-disclosure)、[IDFA/ATT](https://developers.google.com/admob/ios/privacy/idfa)、[UMP](https://developers.google.com/admob/ios/privacy)を参照。実際のSDK Manifestと配信設定も照合してください。
